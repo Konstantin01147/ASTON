@@ -10,5 +10,8 @@ public class SortingTest {
         BubbleSort<Student> groupSort = new BubbleSort<>(new GroupComparator());
         BubbleSort<Student> gradeSort = new BubbleSort<>(new AverageGradeComparator());
         BubbleSort<Student> recordBookSort = new BubbleSort<>(new RecordBookComparator());
+        HeapSort<Student> groupHeap = new HeapSort<>(new GroupComparator());
+        HeapSort<Student> gradeHeap = new HeapSort<>(new AverageGradeComparator());
+        HeapSort<Student> recordBookHeap = new HeapSort<>(new RecordBookComparator());
     }
 }

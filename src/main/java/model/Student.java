@@ -9,7 +9,7 @@ import java.util.Objects;
  * Иммутабельный класс 'Студент' с ручной реализацией паттерна Builder.
  * <p>Содержит три поля: номер группы, средний балл и номер зачётной
  * книжки. Все поля {@code final}; сеттеров нет, экземпляр создаётся
- * только через {@link Student.Builder}, который валидирует значения
+ * только через {@link Builder}, который валидирует значения
  * до сохранения.</p>
  */
 public final class Student {
@@ -71,10 +71,10 @@ public final class Student {
      */
     @Override
     public String toString() {
-        return "Студент{" +
-            "Номер группы='" + groupNumber + '\'' +
-            ", Средний балл=" + averageGrade +
-            ", Номер зачётки=" + recordBookNumber +
+        return "Student{" +
+            "groupNumber='" + groupNumber + '\'' +
+            ", averageGrade=" + averageGrade +
+            ", recordBookNumber=" + recordBookNumber +
             '}';
     }
 
