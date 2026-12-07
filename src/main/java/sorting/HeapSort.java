@@ -46,7 +46,7 @@ public class HeapSort<T> implements SortStrategy<T> {
     public List<T> sort(List<T> collection) {
 
         T buff;
-        if (collection != null && !collection.isEmpty()) {
+        if (collection == null || collection.isEmpty()) {
             return collection;
         }
         buildMaxHeap(collection);
